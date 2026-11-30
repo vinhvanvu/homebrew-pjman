@@ -1,11 +1,11 @@
 # The Homebrew formula for pjman, written by the release (scripts/release.mjs) into the tap vinhvanvu/homebrew-pjman as
 # Formula/pjman.rb after each publish, from the package the release put on npm. Never edited by hand: the next release
-# overwrites it. 0.12.0 and de4fbecb7580441bcb1719183515d9c80456f0b28b61f3673d651b72eb099384 are filled in by the release.
+# overwrites it. 0.13.0 and 07c5e9f404fa0bb2f0ba8527855df1b6a4e084466c9c56361f1d244aec5bd627 are filled in by the release.
 class Pjman < Formula
   desc "Context graph for product development: changes, decisions, the product tree and agent sessions in git"
   homepage "https://github.com/vinhvanvu/pjman"
-  url "https://registry.npmjs.org/@vinhvanvu/pjman/-/pjman-0.12.0.tgz"
-  sha256 "de4fbecb7580441bcb1719183515d9c80456f0b28b61f3673d651b72eb099384"
+  url "https://registry.npmjs.org/@vinhvanvu/pjman/-/pjman-0.13.0.tgz"
+  sha256 "07c5e9f404fa0bb2f0ba8527855df1b6a4e084466c9c56361f1d244aec5bd627"
   license "Apache-2.0"
 
   depends_on "node"
